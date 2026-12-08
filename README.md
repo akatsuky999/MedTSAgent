@@ -1,24 +1,18 @@
 <div align="center">
 
-# MedTSAgent
-
-**One-stop Agentic Medical Time Series Management and Analytics**
-
-<br>
+# MedTSAgent: One-stop Agentic Medical Time Series Management and Analytics
 
 [![Watch on YouTube](https://img.shields.io/badge/%E2%96%B6%20Watch%20Demo%20Video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/_ORLS2Sd2n0)
 
 <br>
 
 <a href="https://youtu.be/_ORLS2Sd2n0" target="_blank">
-  <img src="assets/video_preview.png" alt="Watch MedTSAgent Demonstration Video on YouTube" width="92%">
+  <img src="assets/video_preview.png" alt="Watch MedTSAgent Demonstration Video on YouTube" width="96%">
 </a>
 
-<br>
-
-[youtu.be/_ORLS2Sd2n0](https://youtu.be/_ORLS2Sd2n0)
-
-[MedTSAgent_Video.mp4](./MedTSAgent_Video.mp4)
+<p>
+  <sub><b>▶ Click the preview above to play the demonstration video on YouTube:</b> <a href="https://youtu.be/_ORLS2Sd2n0">https://youtu.be/_ORLS2Sd2n0</a></sub>
+</p>
 
 </div>
 
