@@ -3,7 +3,7 @@
 # MedTSAgent: One-stop Agentic Medical Time Series Management and Analytics
 
 [![Watch on YouTube](https://img.shields.io/badge/%E2%96%B6%20Watch%20Demo%20Video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/GmUAk7q5DvU)
-[![Raw MP4 in Repo](https://img.shields.io/badge/Raw%201080p%20Video-MedTSAgent__Video.mp4-0969DA?style=for-the-badge&logo=github&logoColor=white)](./MedTSAgent_Video.mp4)
+[![Raw MP4 in Repo](https://img.shields.io/badge/Raw%201080p%20Video-MedTSAgent__ICDE27__DEMO.mp4-0969DA?style=for-the-badge&logo=github&logoColor=white)](./MedTSAgent_ICDE27_DEMO.mp4)
 
 <br>
 
